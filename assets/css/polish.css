@@ -1,0 +1,45 @@
+/* Optional visual refinement. Remove this stylesheet link to restore the baseline. */
+body#skrollr-body{background:#faf9f6;color:#292923}
+.section,.oe-section-nav{background:#faf9f6}
+.section .text-area,.section .title{background:transparent}
+#projects-music .album-caption h4,#projects-music .album-caption p,.section .title h2{opacity:1!important;transform:none!important}
+.oe-nav{padding:25px 5%;background:#faf9f6}
+.oe-hero{place-content:end start;text-align:left;padding:0 7% 45px}
+.oe-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.34),rgba(0,0,0,.03) 70%)}
+.oe-hero h1{font-size:46px;letter-spacing:4px;margin-bottom:12px}
+.oe-hero p{margin:0;letter-spacing:2.4px}
+.oe-section-nav{padding:22px 0;gap:48px;border-color:#e2e0d8}
+.oe-section-nav a,.oe-nav a{color:#41443b}
+#about-contact{padding:48px 0 38px}
+#about-contact .row{max-width:780px}
+#about-contact .oe-bio p{font-size:18px;line-height:1.85}
+.section .container{max-width:1080px}
+.section h2{font-size:23px;letter-spacing:1.8px}
+#recentNewsModern{background:#f1f0ea}
+#projects-music .row{gap:30px 28px}
+#projects-music .album-link{padding:5px;background:#f2f1eb;border-color:#deddd5}
+#projects-music .album-caption{padding:14px 2px 8px;min-height:78px}
+#projects-music .album-caption h4{font-size:13px;letter-spacing:.8px;line-height:1.55;margin:0 0 5px}
+#projects-music .album-caption p{line-height:1.5}
+#projects-music{padding-bottom:8px}
+#ensembles{padding-top:8px}
+#ensembles .row{display:flex;flex-wrap:wrap;row-gap:0}
+#ensembles .ensemble-card{display:flex}
+#ensembles .ensemble-card .card{width:100%;height:auto;background:transparent;box-shadow:none}
+body .news-toggle.btn{min-height:54px;border-color:#d6d6ca!important;color:#454a3e!important}
+body .news-toggle.btn:hover,body .news-toggle.btn[aria-expanded="true"]{background:#eeeee5!important;border-color:#626b59!important}
+.rc-player,.video-16x9,iframe[data-testid="embed-iframe"]{max-width:1000px}
+.oe-footer{background:#f1f0ea}
+a:focus-visible,button:focus-visible{outline:2px solid #626b59;outline-offset:4px}
+@media(max-width:760px){
+ .oe-nav{padding:22px 5%}
+ .oe-hero{padding:0 6% 30px}
+ .oe-hero h1{font-size:34px;letter-spacing:3px}
+ .oe-hero p{font-size:11px;letter-spacing:1.6px}
+ #about-contact{padding:34px 0 24px}
+ #about-contact .oe-bio p{font-size:16px}
+ #projects-music .row{gap:24px 18px}
+ #projects-music .album-caption h4{font-size:11px;letter-spacing:.5px}
+ #projects-music .album-caption p{font-size:14px}
+ #ensembles .ensemble-card{width:100%}
+}
